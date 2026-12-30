@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "user": "Min-ji Kim",
+    "rating": 5,
+    "comment": "My skin literally glows after using Seoul Aura products!",
+    "image": "https://i.pinimg.com/736x/48/50/b9/4850b9ccf312520e6c0edee0aea8bc5d.jpg"
+  },
+  {
+    "id": "2",
+    "user": "Sarah J.",
+    "rating": 5,
+    "comment": "The packaging is so aesthetic and the serum is amazing.",
+    "image": "https://i.pinimg.com/1200x/9c/6d/01/9c6d0138b84f469bc580e09e967246ac.jpg"
+  },
+  {
+    "id": "3",
+    "user": "Elena R.",
+    "rating": 4,
+    "comment": "Love the lip tint! It stays on all day without drying.",
+    "image": "https://i.pinimg.com/736x/44/7a/80/447a80ed04cbb673a417d46d3c173048.jpg"
+  }
+]

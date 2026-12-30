@@ -1,0 +1,11 @@
+{
+  "bundleFile": "index-B1kube6c.js",
+  "bundleSha256": "02618621e0b683dee30b5d97123f22fe17c87046684f9359ff61489e3bf0e210",
+  "bundleBytes": 525033,
+  "counts": {
+    "products": 139,
+    "brands": 19,
+    "reviews": 3,
+    "questions": 9
+  }
+}
