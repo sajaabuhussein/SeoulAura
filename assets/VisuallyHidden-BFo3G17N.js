@@ -1,0 +1,1 @@
+import{h as e}from"./usePageTitle-DPXJvNeP.js";var t=e();function n({children:e,live:n}){return t.jsx(`span`,{className:`sr-only`,"aria-live":n===!0?`polite`:void 0,children:e})}export{n as t};

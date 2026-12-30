@@ -1,0 +1,1 @@
+function e(e){return e===`Acne-Prone`?`Acne-prone`:e}export{e as t};

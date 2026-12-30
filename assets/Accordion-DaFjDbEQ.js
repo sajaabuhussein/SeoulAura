@@ -1,0 +1,1 @@
+import{h as e}from"./usePageTitle-DPXJvNeP.js";var t=e();function n({title:e,defaultOpen:n=!1,children:r}){return t.jsxs(`details`,{open:n,className:`border-b border-petal py-[18px]`,children:[t.jsx(`summary`,{className:`min-h-[28px] cursor-pointer font-display text-[21px]`,children:e}),r]})}export{n as t};

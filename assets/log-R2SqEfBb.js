@@ -1,0 +1,1 @@
+function e(e,t={}){console.warn(`[seoul-aura]`,{event:e,...t})}function t(e,t={}){console.error(`[seoul-aura]`,{event:e,...t})}export{e as n,t};

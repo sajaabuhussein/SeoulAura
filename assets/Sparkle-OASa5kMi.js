@@ -1,0 +1,1 @@
+import{h as e}from"./usePageTitle-DPXJvNeP.js";var t=e(),n=`M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z`;function r({size:e,fill:r,style:i}){return t.jsx(`svg`,{"aria-hidden":`true`,width:e,height:e,viewBox:`0 0 24 24`,style:i,children:t.jsx(`path`,{d:n,fill:r})})}export{r as t};
