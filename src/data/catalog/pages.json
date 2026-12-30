@@ -1,0 +1,150 @@
+{
+  "brands": [
+    {
+      "tag": "h1",
+      "text": "Our Brands"
+    },
+    {
+      "tag": "p",
+      "text": "Discover the most innovative and effective K-beauty brands, curated for your skin's unique needs."
+    }
+  ],
+  "about": [
+    {
+      "tag": "h1",
+      "text": "The Essence of "
+    },
+    {
+      "tag": "span",
+      "text": "Seoul Aura"
+    },
+    {
+      "tag": "p",
+      "text": "Born in the heart of Seoul, Seoul Aura brings the sophisticated, effective, and innovative world of K-beauty to your doorstep. We believe that beauty is an aura—a reflection of your inner health and confidence."
+    },
+    {
+      "tag": "p",
+      "text": "Our mission is to curate only the highest quality products that combine traditional Korean herbal wisdom with cutting-edge dermatological science. Every product in our collection is hand-picked and tested by our experts."
+    },
+    {
+      "tag": "p",
+      "text": "Authentic Products"
+    },
+    {
+      "tag": "p",
+      "text": "Happy Customers"
+    },
+    {
+      "tag": "img",
+      "text": "Seoul Cityscape"
+    }
+  ],
+  "shipping": [
+    {
+      "tag": "p",
+      "text": "Shipping Policy"
+    },
+    {
+      "tag": "h3",
+      "text": "Domestic Shipping (Lebanon)"
+    },
+    {
+      "tag": "p",
+      "text": "We offer reliable delivery across all regions of Lebanon. Orders are typically processed within 24 hours and delivered within 2-4 business days."
+    },
+    {
+      "tag": "li",
+      "text": "Standard Delivery: $3.00 (Free on orders over $50)"
+    },
+    {
+      "tag": "li",
+      "text": "Express Delivery (Beirut & South Lebanon): $6.00 (Next day)"
+    },
+    {
+      "tag": "h3",
+      "text": "Order Tracking"
+    },
+    {
+      "tag": "p",
+      "text": "Once your order is dispatched, you will receive a confirmation message via WhatsApp or Instagram."
+    }
+  ],
+  "returns": [
+    {
+      "tag": "p",
+      "text": "Returns & Exchanges"
+    },
+    {
+      "tag": "h3",
+      "text": "Our Return Policy"
+    },
+    {
+      "tag": "p",
+      "text": "Due to the nature of skincare products, we can only accept returns for items that are unopened, unused, and in their original packaging within 7 days of delivery."
+    },
+    {
+      "tag": "h3",
+      "text": "How to Return"
+    },
+    {
+      "tag": "p",
+      "text": "To initiate a return, please contact our support team via Instagram with your order number and reason for return."
+    },
+    {
+      "tag": "h3",
+      "text": "Damaged Items"
+    },
+    {
+      "tag": "p",
+      "text": "If you receive a damaged or incorrect item, please notify us within 48 hours of receipt for a free replacement or full refund."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are your products authentic?",
+      "a": "Yes, 100%. We source all our products directly from authorized distributors in South Korea to ensure authenticity and freshness."
+    },
+    {
+      "q": "How do I know which products are right for me?",
+      "a": "We recommend taking our Skin Analysis Quiz on the home page! It's designed to help you find the perfect routine for your specific skin type."
+    },
+    {
+      "q": "Do you offer consultations?",
+      "a": "Yes! You can message us on Instagram @seoulauraofficial for a personalized skincare consultation with our experts."
+    },
+    {
+      "q": "What payment methods do you accept?",
+      "a": "We currently accept Cash on Delivery (COD) only."
+    }
+  ],
+  "contact": [
+    {
+      "tag": "p",
+      "text": "Contact Us"
+    },
+    {
+      "tag": "p",
+      "text": "Have a question or need skincare advice? We're here to help you glow! Reach out to us through any of the following channels:"
+    },
+    {
+      "tag": "p",
+      "text": "WhatsApp"
+    },
+    {
+      "tag": "p",
+      "text": "Instagram"
+    },
+    {
+      "tag": "p",
+      "text": "@seoulauraofficial"
+    },
+    {
+      "tag": "p",
+      "text": "Location"
+    },
+    {
+      "tag": "p",
+      "text": "NBC-LEBANON"
+    }
+  ]
+}

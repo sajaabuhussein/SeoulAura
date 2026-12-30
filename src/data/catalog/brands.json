@@ -1,0 +1,97 @@
+[
+  {
+    "id": "abib",
+    "name": "Abib",
+    "description": "Minimalist skincare that pursues the natural beauty of skin."
+  },
+  {
+    "id": "cosrx",
+    "name": "COSRX",
+    "description": "Effective solutions for all skin concerns using skin-friendly ingredients."
+  },
+  {
+    "id": "anua",
+    "name": "Anua",
+    "description": "Focusing on pure ingredients to relax and soothe your skin."
+  },
+  {
+    "id": "axis-y",
+    "name": "Axis-Y",
+    "description": "Climate-inspired skincare solutions for modern lifestyles."
+  },
+  {
+    "id": "eqqualberry",
+    "name": "Eqqualberry",
+    "description": "Innovative skincare focusing on skin energy and resilience."
+  },
+  {
+    "id": "skin1004",
+    "name": "SKIN1004",
+    "description": "Harnessing the power of raw nature from Madagascar."
+  },
+  {
+    "id": "medicube",
+    "name": "Medicube",
+    "description": "Derma-inspired skincare built around clinically tested actives like PDRN and collagen."
+  },
+  {
+    "id": "dr-althea",
+    "name": "Dr. Althea",
+    "description": "Gentle, effective formulas that calm and restore sensitive skin."
+  },
+  {
+    "id": "vt-cosmetics",
+    "name": "VT Cosmetics",
+    "description": "Home of Reedle Shot — cica micro-needle technology for visible renewal."
+  },
+  {
+    "id": "dr-melaxin",
+    "name": "Dr.Melaxin",
+    "description": "Calcium and rice-powered skincare for firm, luminous skin."
+  },
+  {
+    "id": "epii",
+    "name": "epii",
+    "description": "Science-led, dual-action formulas for resilient, glowing skin."
+  },
+  {
+    "id": "numbuzin",
+    "name": "Numbuzin",
+    "description": "Numbered skincare solutions, each targeting a specific skin concern."
+  },
+  {
+    "id": "somebymi",
+    "name": "SOME BY MI",
+    "description": "Targeted treatments for troubled skin, from retinol to AHA/BHA care."
+  },
+  {
+    "id": "beauty-of-joseon",
+    "name": "Beauty of Joseon",
+    "description": "Hanbang beauty rituals reimagined with modern, gentle formulas."
+  },
+  {
+    "id": "centellian-24",
+    "name": "Centellian 24",
+    "description": "Pharmaceutical-grade centella care for barrier repair and anti-aging."
+  },
+  {
+    "id": "arencia",
+    "name": "Arencia",
+    "description": "Clean, ingredient-forward Korean skincare for a fresh, healthy glow."
+  },
+  {
+    "id": "biodance",
+    "name": "Biodance",
+    "description": "Bio-collagen masks that melt into the skin for an overnight glow."
+  },
+  {
+    "id": "celimax",
+    "name": "Celimax",
+    "description": "Simple, high-performing skincare built on proven active ingredients."
+  },
+  {
+    "id": "laneige",
+    "name": "Laneige",
+    "description": "Water science skincare famous for its iconic Lip Sleeping Mask."
+  }
+]

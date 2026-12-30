@@ -1,0 +1,140 @@
+id,brand,original,display,source,status
+abib-sunstick,Abib,Abib Air Sunstick Smoothing Bar,Air Sunstick Smoothing Bar,automatic,changed
+abib-collagen-pad,Abib,Abib Jericho Rose Collagen Pad,Jericho Rose Collagen Pad,automatic,changed
+abib-lip-mask,Abib,Abib PDRN Collagen Lip Mask,PDRN Collagen Lip Mask,automatic,changed
+abib-overnight-mask,Abib,Abib Rice Probiotics Overnight Mask,Rice Probiotics Overnight Mask,automatic,changed
+anua-niacinamide,Anua,Anua 10+ Niacinamide Serum,10+ Niacinamide Serum,automatic,changed
+anua-toner,Anua,Anua Heartleaf 77% Soothing Toner,Heartleaf 77% Soothing Toner,design,changed
+anua-oil,Anua,Anua Heartleaf Pore Cleansing Oil,Heartleaf Pore Cleansing Oil,design,changed
+anua-foam,Anua,Anua Heartleaf Pore Cleansing Foam,Heartleaf Pore Cleansing Foam,automatic,changed
+anua-peach,Anua,Anua Peach 70+ Niacinamide Serum,Peach 70+ Niacinamide Serum,automatic,changed
+anua-azelaic-acid,Anua,Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum,Azelaic Acid 10 Hyaluron Redness Soothing Serum,automatic,changed
+anua-pdrn-capsule-mist,Anua,Anua PDRN Hyaluronic Acid Hydrating Capsule Mist,PDRN Hyaluronic Acid Hydrating Capsule Mist,automatic,changed
+arencia-vitamin-c-booster,Arencia,Arencia Vitamin C Booster Shot 30ml,Vitamin C Booster Shot 30ml,automatic,changed
+axis-y-sunscreen,Axis-Y,Axis-Y Physical Sunscreen,Physical Sunscreen,automatic,changed
+axis-y-serum,Axis-Y,Axis-Y Dark Spot Correcting Serum,Dark Spot Correcting Serum,automatic,changed
+axis-y-vegan-collagen-eye-serum,Axis-Y,Axis-Y Vegan Collagen Eye Serum 10ml,Vegan Collagen Eye Serum 10ml,automatic,changed
+boj-relief-sun,Beauty of Joseon,Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+ PA++++,Relief Sun: Rice + Probiotics SPF50+,design,changed
+biodance-mask,Biodance,Biodance Bio collagen real deep mask,Bio Collagen Real Deep Mask,automatic,changed
+celimax-retinal,Celimax,Celimax Retinal Shot Tightening Booster 15 ml,Retinal Shot Tightening Booster 15ml,design,changed
+centellian-madeca-time-reverse,Centellian 24,Centellian 24 Madeca Cream Time Reverse,Madeca Cream Time Reverse,automatic,changed
+ac-blemish-mask,COSRX,AC Collection Blemish Care Mask,AC Collection Blemish Care Mask,automatic,unchanged
+acne-patch,COSRX,Acne Pimple Master Patch,Acne Pimple Master Patch,design,unchanged
+snail-cream,COSRX,Advanced Snail 92 All in one Cream,Advanced Snail 92 All in One Cream,automatic,changed
+snail-essence,COSRX,Advanced Snail 96 Mucin Essence,Advanced Snail 96 Mucin Essence,design,unchanged
+snail-eye-patch,COSRX,Advanced Snail Hydrogel Eye Patch,Advanced Snail Hydrogel Eye Patch,automatic,unchanged
+snail-cleanser,COSRX,Advanced Snail Mucin Gel Cleanser,Advanced Snail Mucin Gel Cleanser,automatic,unchanged
+snail-eye-cream,COSRX,Advanced Snail Peptide Eye Cream,Advanced Snail Peptide Eye Cream,automatic,unchanged
+aha-bha-toner,COSRX,AHA/BHA Clarifying Treatment Toner,AHA/BHA Clarifying Treatment Toner,automatic,unchanged
+bha-liquid,COSRX,BHA Blackhead Power Liquid,BHA Blackhead Power Liquid,automatic,unchanged
+cosrx-niacinamide-15,COSRX,The Niacinamide 15 Serum,The Niacinamide 15 Serum,automatic,unchanged
+cosrx-retinol-01,COSRX,The Retinol 0.1 Cream,The Retinol 0.1 Cream,automatic,unchanged
+cosrx-vit-c-13,COSRX,The Vitamin C 13 Serum,The Vitamin C 13 Serum,automatic,unchanged
+cosrx-ultra-light-sunscreen,COSRX,COSRX Ultra Light Invisible Sunscreen 50ml,Ultra Light Invisible Sunscreen 50ml,automatic,changed
+cosrx-rice-mask,COSRX,Ultimate Nourishing Rice Overnight Spa Mask,Ultimate Nourishing Rice Overnight Spa Mask,automatic,unchanged
+cosrx-snail-sheet-mask,COSRX,Advanced Snail Mucin Power Sheet Mask,Advanced Snail Mucin Power Sheet Mask,automatic,unchanged
+cosrx-peptide-collagen-hydrogel-mask,COSRX,COSRX The Peptide Collagen Lifting Glow Hydrogel Mask,The Peptide Collagen Lifting Glow Hydrogel Mask,automatic,changed
+cosrx-peptide-collagen-eye-patch,COSRX,COSRX The Peptide Collagen Hydrogel Eye Patch,The Peptide Collagen Hydrogel Eye Patch,automatic,changed
+cosrx-aloe-tone-up-sunscreen,COSRX,COSRX Aloe 54.2 Aqua Tone-Up Sunscreen,Aloe 54.2 Aqua Tone-Up Sunscreen,automatic,changed
+cosrx-hyaluronic-essence,COSRX,COSRX Hyaluronic Acid Hydra Power Essence,Hyaluronic Acid Hydra Power Essence,automatic,changed
+cosrx-oil-free-lotion,COSRX,COSRX Oil-Free Ultra-Moisturizing Lotion,Oil-Free Ultra-Moisturizing Lotion,automatic,changed
+cosrx-retinol-05-oil,COSRX,COSRX The Retinol 0.5 Oil,The Retinol 0.5 Oil,automatic,changed
+cosrx-good-morning-cleanser,COSRX,COSRX Low pH Good Morning Gel Cleanser,Low pH Good Morning Gel Cleanser,automatic,changed
+cosrx-vitamin-c-23-serum,COSRX,COSRX The Vitamin C 23 Serum,The Vitamin C 23 Serum,automatic,changed
+cosrx-salicylic-cleanser,COSRX,COSRX Salicylic Acid Daily Gentle Cleanser,Salicylic Acid Daily Gentle Cleanser,automatic,changed
+cosrx-6-peptide-booster,COSRX,COSRX The 6 Peptide Skin Booster Serum,The 6 Peptide Skin Booster Serum,automatic,changed
+cosrx-clear-fit-patch,COSRX,COSRX Clear Fit Master Patch,Clear Fit Master Patch,automatic,changed
+dr-althea-barrier,Dr. Althea,Dr. Althea 147 barrier cream 50ML,147 Barrier Cream 50ml,automatic,changed
+dr-althea-relief,Dr. Althea,Dr. Althea 345 relief cream 50ML,345 Relief Cream 50ml,design,changed
+dr-althea-vit-c,Dr. Althea,Dr. Althea Vitamin C Boosting Serum,Vitamin C Boosting Serum,automatic,changed
+dr-althea-eye-serum,Dr. Althea,Dr. Althea Eye Serum,Eye Serum,automatic,changed
+dr-althea-gel-cleanser,Dr. Althea,Dr. Althea Green Relief Amino Gel Cleanser,Green Relief Amino Gel Cleanser,automatic,changed
+dr-althea-radiance-essence,Dr. Althea,Dr. Althea Natural Radiance Essence,Natural Radiance Essence,automatic,changed
+dr-althea-cleansing-balm,Dr. Althea,Dr. Althea Pure Grinding Cleansing Balm,Pure Grinding Cleansing Balm,automatic,changed
+dr-althea-345-mist,Dr. Althea,Dr.Althea 345 Relief Cream Mist,345 Relief Cream Mist,automatic,changed
+dr-althea-reju-cream,Dr. Althea,Dr.Althea Reju 5000 Cream,Reju 5000 Cream,automatic,changed
+dr-althea-345-cream-mask,Dr. Althea,Dr. Althea 345 Relief Cream Mask,345 Relief Cream Mask,automatic,changed
+dr-althea-gentle-vitamin-c,Dr. Althea,Dr. Althea Gentle Vitamin C Serum 30ml,Gentle Vitamin C Serum 30ml,automatic,changed
+dr-melaxin-dark-spot-eye-cream,Dr.Melaxin,Dr.Melaxin Calcium Dark Spot Cover Eye Cream,Calcium Dark Spot Cover Eye Cream,automatic,changed
+dr-melaxin-calcium-multi-balm,Dr.Melaxin,Dr.Melaxin Cemenrete Calcium Multi Balm,Cemenrete Calcium Multi Balm,automatic,changed
+dr-melaxin-black-rice-peel-shot,Dr.Melaxin,Dr.Melaxin Peel Shot Exfoliating Black Rice Ampoule,Peel Shot Exfoliating Black Rice Ampoule,automatic,changed
+dr-melaxin-white-rice-peel-shot,Dr.Melaxin,Dr.Melaxin Peel Shot Exfoliating White Rice Ampoule,Peel Shot Exfoliating White Rice Ampoule,automatic,changed
+epii-new-skin-toner,epii,epii New Skin Toner Snow Mushroom & PHA,New Skin Toner Snow Mushroom & PHA,automatic,changed
+epii-double-up-ectoin-panthenol,epii,epii Double Up Cream Ectoin & Panthenol,Double Up Cream Ectoin & Panthenol,automatic,changed
+epii-hpr-pro-shot,epii,epii HPR Pro-Shot Retinoid Serum,HPR Pro-Shot Retinoid Serum,automatic,changed
+epii-double-up-nad-txa,epii,epii Double Up Cream NAD+ NMN & TXA,Double Up Cream NAD+ NMN & TXA,automatic,changed
+eqqualberry-bakuchiol-cream,Eqqualberry,Eqqualberry Bakuchiol Plumping Capsule Cream,Bakuchiol Plumping Capsule Cream,automatic,changed
+eqqualberry-bakuchiol-serum,Eqqualberry,Eqqualberry Bakuchiol Plumping Serum,Bakuchiol Plumping Serum,automatic,changed
+eqqualberry-nad-cream,Eqqualberry,Eqqualberry NAD+ Peptide Boosting Cream,NAD+ Peptide Boosting Cream,automatic,changed
+eqqualberry-nad-serum,Eqqualberry,Eqqualberry NAD+ Peptide Boosting Smoothie Serum,NAD+ Peptide Boosting Smoothie Serum,design,changed
+eqqualberry-vitamin-cream,Eqqualberry,Eqqualberry Vitamin Illuminating Cream,Vitamin Illuminating Cream,automatic,changed
+eqqualberry-vitamin-serum,Eqqualberry,Eqqualberry Vitamin Illuminating Serum,Vitamin Illuminating Serum,automatic,changed
+laneige-lip-mask,Laneige,LANEIGE LIP SLEEPING MASK (Berry 20g),"Lip Sleeping Mask, Berry 20g",design,changed
+medicube-glutathione,Medicube,Medicube AGE-R Glutathione Glow Capsule Cream,AGE-R Glutathione Glow Capsule Cream,automatic,changed
+medicube-collagen-jelly,Medicube,Medicube Collagen Jelly Cream,Collagen Jelly Cream,automatic,changed
+medicube-pore-pad,Medicube,Medicube Zero Pore Pad,Zero Pore Pad,automatic,changed
+medicube-collagen-mask,Medicube,Medicube Collagen Overnight Wrapping Mask,Collagen Overnight Wrapping Mask,automatic,changed
+medicube-pdrn-serum,Medicube,Medicube PDRN Pink Peptide Serum,PDRN Pink Peptide Serum,automatic,changed
+medicube-pdrn-cream,Medicube,Medicube PDRN Pink Capsule Cream,PDRN Pink Capsule Cream,automatic,changed
+medicube-kojic-turmeric-pad,Medicube,Medicube Kojic Acid Turmeric Pad,Kojic Acid Turmeric Pad,automatic,changed
+medicube-deep-lifting-eye-cream,Medicube,Medicube Deep Lifting Peptide Eye Cream,Deep Lifting Peptide Eye Cream,automatic,changed
+medicube-pdrn-multi-balm,Medicube,Medicube PDRN Pink Collagen Volume Multi Balm,PDRN Pink Collagen Volume Multi Balm,automatic,changed
+medicube-pdrn-vita-coating-mask,Medicube,Medicube PDRN Pink Vita Coating Mask,PDRN Pink Vita Coating Mask,automatic,changed
+medicube-pdrn-lip-sleeping-mask,Medicube,Medicube PDRN Pink Lip Sleeping Mask,PDRN Pink Lip Sleeping Mask,automatic,changed
+medicube-pdrn-collagen-gel-mask,Medicube,Medicube PDRN Pink Collagen Gel Mask (4ea),PDRN Pink Collagen Gel Mask (4ea),automatic,changed
+medicube-hypochlorous-spray,Medicube,Medicube Hypochlorous Acid Daily Facial Spray,Hypochlorous Acid Daily Facial Spray,automatic,changed
+medicube-hyaluronic-capsule-cream,Medicube,Medicube Hyaluronic Moisturizing Capsule Cream,Hyaluronic Moisturizing Capsule Cream,automatic,changed
+medicube-txa-capsule-cream,Medicube,Medicube TXA Niacinamide Capsule Cream,TXA Niacinamide Capsule Cream,automatic,changed
+medicube-txa-niacinamide-serum,Medicube,Medicube TXA Niacinamide 15 Serum,TXA Niacinamide 15 Serum,automatic,changed
+medicube-kojic-turmeric-serum,Medicube,Medicube Kojic Acid Turmeric Niacinamide Serum,Kojic Acid Turmeric Niacinamide Serum,automatic,changed
+medicube-kojic-wrapping-mask,Medicube,Medicube Kojic Acid Turmeric Overnight Wrapping Mask,Kojic Acid Turmeric Overnight Wrapping Mask,automatic,changed
+medicube-blackhead-mud-mask,Medicube,Medicube Zero Pore Blackhead Mud Mask,Zero Pore Blackhead Mud Mask,automatic,changed
+medicube-pdrn-eye-cream,Medicube,Medicube PDRN Pink Peptide Eye Cream,PDRN Pink Peptide Eye Cream,automatic,changed
+medicube-collagen-glow-serum,Medicube,Medicube Collagen Glow Booster Serum,Collagen Glow Booster Serum,automatic,changed
+medicube-caffeine-wrapping-mask,Medicube,Medicube PDRN Pink Caffeine Night Wrapping Mask,PDRN Pink Caffeine Night Wrapping Mask,automatic,changed
+medicube-age-r-vita-c-pro,Medicube,Medicube AGE-R Vita C Pro,AGE-R Vita C Pro,automatic,changed
+medicube-c-capsule-cream,Medicube,Medicube C Capsule Cream,C Capsule Cream,automatic,changed
+medicube-zero-exosome-shot,Medicube,"Medicube Zero Exosome Shot 2,000 PPM","Zero Exosome Shot 2,000 PPM",automatic,changed
+numbuzin-eye-cream,Numbuzin,Numbuzin 9+ Retinol Volumetox Eye Cream,9+ Retinol Volumetox Eye Cream,automatic,changed
+numbuzin-nad-lifting,Numbuzin,Numbuzin No.9 NAD+ BIO Lifting,No.9 NAD+ BIO Lifting,automatic,changed
+centella-matrixyl-ampoule,SKIN1004,SKIN1004 CENTELLA MATRIXYL 10 BOOSTING SHOT AMPOULE,Centella Matrixyl 10 Boosting Shot Ampoule,automatic,changed
+centella-niacinamide-ampoule,SKIN1004,SKIN1004 CENTELLA NIACINAMIDE 10 BOOSTING SHOT AMPOULE,Centella Niacinamide 10 Boosting Shot Ampoule,automatic,changed
+centella-cocoon-mask,SKIN1004,SKIN1004 CENTELLA ZOMBIE BEAUTY COCOON SOAP MASK,Centella Zombie Beauty Cocoon Soap Mask,automatic,changed
+centella-mummy-pack,SKIN1004,SKIN1004 CENTELLA ZOMBIE BEAUTY MUMMY PACK & ACTIVATOR KIT,Centella Zombie Beauty Mummy Pack & Activator Kit,automatic,changed
+centella-suncream,SKIN1004,SKIN1004 CENTELLA AIR-FIT SUNCREAM LIGHT,Centella Air-Fit Suncream Light,automatic,changed
+centella-ampoule,SKIN1004,SKIN1004 CENTELLA AMPOULE,Centella Ampoule,automatic,changed
+centella-oil,SKIN1004,SKIN1004 CENTELLA CLEANSING OIL,Centella Cleansing Oil,automatic,changed
+centella-cream,SKIN1004,SKIN1004 CENTELLA CREAM,Centella Cream,automatic,changed
+centella-sun-serum,SKIN1004,SKIN1004 CENTELLA HYALU-CICA WATER-FIT SUN SERUM,Centella Hyalu-Cica Water-Fit Sun Serum,automatic,changed
+centella-poremizing-foam,SKIN1004,SKIN1004 CENTELLA POREMIZING DEEP CLEANSING FOAM,Centella Poremizing Deep Cleansing Foam,automatic,changed
+centella-poremizing-ampoule,SKIN1004,SKIN1004 CENTELLA POREMIZING FRESH AMPOULE,Centella Poremizing Fresh Ampoule,automatic,changed
+centella-probio-cica-eye,SKIN1004,SKIN1004 CENTELLA PROBIO-CICA BAKUCHIOL EYE CREAM,Centella Probio-Cica Bakuchiol Eye Cream,automatic,changed
+centella-tea-trica-amp,SKIN1004,SKIN1004 CENTELLA TEA-TRICA RELIEF AMPOULE,Centella Tea-Trica Relief Ampoule,automatic,changed
+centella-tone-brightening-amp,SKIN1004,SKIN1004 CENTELLA TONE BRIGHTENING CAPSULE AMP,Centella Tone Brightening Capsule Amp,automatic,changed
+centella-poremizing-stick,SKIN1004,SKIN1004 CENTELLA POREMIZING QUICK CLAY STICK MASK,Centella Poremizing Quick Clay Stick Mask,automatic,changed
+skin1004-quick-calming-pad,SKIN1004,SKIN1004 CENTELLA QUICK CALMING PAD,Centella Quick Calming Pad,automatic,changed
+skin1004-ampoule-foam,SKIN1004,SKIN1004 CENTELLA AMPOULE FOAM,Centella Ampoule Foam,automatic,changed
+skin1004-poremizing-clear-toner,SKIN1004,SKIN1004 CENTELLA POREMIZING CLEAR TONER,Centella Poremizing Clear Toner,automatic,changed
+skin1004-probio-cica-enrich-cream,SKIN1004,SKIN1004 CENTELLA PROBIO-CICA ENRICH CREAM,Centella Probio-Cica Enrich Cream,automatic,changed
+skin1004-tea-trica-b5-cream,SKIN1004,SKIN1004 CENTELLA TEA-TRICA B5 CREAM,Centella Tea-Trica B5 Cream,automatic,changed
+skin1004-silky-fit-sun-stick,SKIN1004,SKIN1004 CENTELLA HYALU-CICA SILKY-FIT SUN STICK,Centella Hyalu-Cica Silky-Fit Sun Stick,automatic,changed
+skin1004-hyalu-cica-sleeping-pack,SKIN1004,SKIN1004 CENTELLA HYALU-CICA SLEEPING PACK,Centella Hyalu-Cica Sleeping Pack,automatic,changed
+skin1004-tone-brightening-gel-foam,SKIN1004,SKIN1004 CENTELLA TONE BRIGHTENING CLEANSING GEL FOAM,Centella Tone Brightening Cleansing Gel Foam,automatic,changed
+skin1004-glow-duo,SKIN1004,SKIN1004 CENTELLA GLOW 1004 DUO,Centella Glow 1004 Duo,automatic,changed
+skin1004-retinol-boosting-shot,SKIN1004,SKIN1004 CENTELLA RETINOL 0.2 BOOSTING SHOT AMPOULE,Centella Retinol 0.2 Boosting Shot Ampoule,automatic,changed
+skin1004-velvet-finish-sunscreen,SKIN1004,SKIN1004 CENTELLA POREMIZING VELVET FINISH SUNSCREEN,Centella Poremizing Velvet Finish Sunscreen,automatic,changed
+skin1004-zombie-witch-pack,SKIN1004,SKIN1004 CENTELLA ZOMBIE BEAUTY WITCH PACK 16EA,Centella Zombie Beauty Witch Pack 16ea,automatic,changed
+skin1004-hyalu-cica-cloudy-mist,SKIN1004,SKIN1004 CENTELLA HYALU-CICA CLOUDY MIST,Centella Hyalu-Cica Cloudy Mist,automatic,changed
+skin1004-toning-toner,SKIN1004,SKIN1004 CENTELLA TONING TONER,Centella Toning Toner,automatic,changed
+skin1004-soothing-cream,SKIN1004,SKIN1004 CENTELLA SOOTHING CREAM,Centella Soothing Cream,automatic,changed
+skin1004-zombie-pumpkin-pack,SKIN1004,SKIN1004 CENTELLA ZOMBIE BEAUTY PUMPKIN PACK,Centella Zombie Beauty Pumpkin Pack,automatic,changed
+skin1004-hyalu-cica-blue-serum,SKIN1004,SKIN1004 CENTELLA HYALU-CICA BLUE SERUM,Centella Hyalu-Cica Blue Serum,automatic,changed
+skin1004-hyalu-cica-brightening-toner,SKIN1004,SKIN1004 CENTELLA HYALU-CICA BRIGHTENING TONER,Centella Hyalu-Cica Brightening Toner,automatic,changed
+skin1004-zombie-pack-kit,SKIN1004,SKIN1004 CENTELLA ZOMBIE BEAUTY ZOMBIE PACK & ACTIVATOR KIT,Centella Zombie Beauty Zombie Pack & Activator Kit,automatic,changed
+somebymi-retinol-serum,SOME BY MI,SOMEBYMI Retinol Intense Reactivating Serum,Retinol Intense Reactivating Serum,automatic,changed
+somebymi-retinol-eye-cream,SOME BY MI,SOMEBYMI Retinol Intense Reactivating Eye Cream,Retinol Intense Reactivating Eye Cream,automatic,changed
+somebymi-retinol-trial-kit,SOME BY MI,SOMEBYMI Retinol Intense Trial Kit,Retinol Intense Trial Kit,automatic,changed
+vt-reedle-shot-lifting-cream,VT Cosmetics,VT Reedle Shot Lifting Cream,Reedle Shot Lifting Cream,automatic,changed
+vt-reedle-shot-lifting-serum,VT Cosmetics,VT Reedle Shot Lifting Serum,Reedle Shot Lifting Serum,automatic,changed
+vt-reedle-shot-100,VT Cosmetics,VT Reedle Shot 100,Reedle Shot 100,automatic,changed
+vt-reedle-lip-plumper,VT Cosmetics,VT Reedle Shot Lip Plumper Expert,Reedle Shot Lip Plumper Expert,automatic,changed

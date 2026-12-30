@@ -1,0 +1,51 @@
+/*
+ * Design system entry. Tailwind's preflight reset is deliberately NOT imported: the approved
+ * design was authored against the browser's default styles (UA button padding, default
+ * disclosure triangle, ...) and matches pixel for pixel only when those defaults are kept.
+ */
+@import '@fontsource/rozha-one/latin-400.css';
+@import '@fontsource/pinyon-script/latin-400.css';
+@import '@fontsource/montserrat/latin-400.css';
+@import '@fontsource/montserrat/latin-500.css';
+@import '@fontsource/montserrat/latin-600.css';
+@import '@fontsource/montserrat/latin-700.css';
+
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@theme {
+  --color-wine: #6e0f1c;
+  --color-wine-deep: #4a0a14;
+  --color-blush: #f4dcdc;
+  --color-petal: #f4c9cf;
+  --color-cream: #fbf5f0;
+  --color-muted: #7a2a36;
+  /* Allowed only for large text and decoration: 4.2:1 on blush fails AA for body text. */
+  --color-rose: #b04558;
+  --font-display: 'Rozha One', serif;
+  --font-script: 'Pinyon Script', serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background: var(--color-cream);
+  }
+  a {
+    color: var(--color-wine);
+  }
+  a:hover {
+    color: var(--color-wine-deep);
+  }
+  /* Rozha One has a single weight; never synthesise a bold or italic. */
+  :where(.font-display) {
+    font-synthesis: none;
+  }
+  /* Keyboard focus only, so static screenshots are unchanged. Dark sections set --focus-ring. */
+  :focus-visible {
+    outline: 2px solid var(--focus-ring, var(--color-wine));
+    outline-offset: 2px;
+  }
+}

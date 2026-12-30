@@ -1,0 +1,584 @@
+{
+  "goals": {
+    "breakouts": {
+      "id": "breakouts",
+      "text": {
+        "en": "Clear up acne and blemishes",
+        "ar": "تصفية حب الشباب والشوائب"
+      }
+    },
+    "dark_spots": {
+      "id": "dark_spots",
+      "text": {
+        "en": "Fade dark spots and uneven tone",
+        "ar": "تفتيح البقع الداكنة وتوحيد اللون"
+      }
+    },
+    "dullness": {
+      "id": "dullness",
+      "text": {
+        "en": "Boost glow and fight dullness",
+        "ar": "زيادة الإشراق ومحاربة البهتان"
+      }
+    },
+    "fine_lines": {
+      "id": "fine_lines",
+      "text": {
+        "en": "Soften fine lines and wrinkles",
+        "ar": "تخفيف الخطوط الدقيقة والتجاعيد"
+      }
+    },
+    "dryness_barrier": {
+      "id": "dryness_barrier",
+      "text": {
+        "en": "Deep hydration and barrier repair",
+        "ar": "ترطيب عميق وإصلاح حاجز البشرة"
+      }
+    },
+    "redness": {
+      "id": "redness",
+      "text": {
+        "en": "Calm redness and irritation",
+        "ar": "تهدئة الاحمرار والتهيج"
+      }
+    },
+    "pores_texture": {
+      "id": "pores_texture",
+      "text": {
+        "en": "Refine pores and rough texture",
+        "ar": "تصغير المسام وتنعيم الملمس"
+      }
+    }
+  },
+  "goalOrder": [
+    "breakouts",
+    "dark_spots",
+    "dullness",
+    "fine_lines",
+    "dryness_barrier",
+    "redness",
+    "pores_texture"
+  ],
+  "noneOption": {
+    "id": "none",
+    "text": {
+      "en": "Nothing else right now",
+      "ar": "لا شيء آخر حاليًا"
+    }
+  },
+  "questions": [
+    {
+      "id": "oil",
+      "text": {
+        "en": "How does your skin feel by midday?",
+        "ar": "كيف تشعر بشرتك بحلول منتصف النهار؟"
+      },
+      "options": [
+        {
+          "id": "tight_flaky",
+          "text": {
+            "en": "Tight and flaky",
+            "ar": "مشدودة ومتقشرة"
+          }
+        },
+        {
+          "id": "comfortable",
+          "text": {
+            "en": "Comfortable and balanced",
+            "ar": "مرتاحة ومتوازنة"
+          }
+        },
+        {
+          "id": "tzone",
+          "text": {
+            "en": "Shiny only in the T-zone",
+            "ar": "لامعة فقط في منطقة T"
+          }
+        },
+        {
+          "id": "shiny_all",
+          "text": {
+            "en": "Shiny all over",
+            "ar": "لامعة في كل مكان"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hydration",
+      "text": {
+        "en": "How does your skin feel 30 minutes after cleansing, before applying anything?",
+        "ar": "كيف تشعر بشرتك بعد 30 دقيقة من التنظيف وقبل وضع أي منتج؟"
+      },
+      "options": [
+        {
+          "id": "tight_fast",
+          "text": {
+            "en": "Very tight, I need product right away",
+            "ar": "مشدودة جدًا وأحتاج منتجًا فورًا"
+          }
+        },
+        {
+          "id": "slightly_tight",
+          "text": {
+            "en": "Slightly tight",
+            "ar": "مشدودة قليلًا"
+          }
+        },
+        {
+          "id": "comfortable",
+          "text": {
+            "en": "Comfortable",
+            "ar": "مرتاحة"
+          }
+        },
+        {
+          "id": "never_tight",
+          "text": {
+            "en": "Never tight, can feel greasy",
+            "ar": "لا تشعر بالشد أبدًا وقد تكون دهنية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reactivity",
+      "text": {
+        "en": "Does your skin sting or turn red easily?",
+        "ar": "هل تلسع بشرتك أو تحمر بسهولة؟"
+      },
+      "options": [
+        {
+          "id": "very_easily",
+          "text": {
+            "en": "Yes, very easily",
+            "ar": "نعم، بسهولة تامة"
+          }
+        },
+        {
+          "id": "new_products",
+          "text": {
+            "en": "Only with new products",
+            "ar": "فقط مع المنتجات الجديدة"
+          }
+        },
+        {
+          "id": "rarely",
+          "text": {
+            "en": "Rarely or never",
+            "ar": "نادرًا أو أبدًا"
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakouts",
+      "text": {
+        "en": "How often do you experience breakouts?",
+        "ar": "كم مرة تعاني من ظهور البثور؟"
+      },
+      "options": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "Constantly (active acne)",
+            "ar": "باستمرار (حب شباب نشط)"
+          }
+        },
+        {
+          "id": "occasional",
+          "text": {
+            "en": "Occasionally (for example hormonal)",
+            "ar": "أحيانًا (مثل البثور الهرمونية)"
+          }
+        },
+        {
+          "id": "rarely",
+          "text": {
+            "en": "Rarely or never",
+            "ar": "نادرًا أو أبدًا"
+          }
+        }
+      ]
+    },
+    {
+      "id": "primary",
+      "text": {
+        "en": "What is your #1 skin goal right now?",
+        "ar": "ما هو هدفك الأول لبشرتك الآن؟"
+      },
+      "options": [
+        {
+          "id": "breakouts",
+          "text": {
+            "en": "Clear up acne and blemishes",
+            "ar": "تصفية حب الشباب والشوائب"
+          }
+        },
+        {
+          "id": "dark_spots",
+          "text": {
+            "en": "Fade dark spots and uneven tone",
+            "ar": "تفتيح البقع الداكنة وتوحيد اللون"
+          }
+        },
+        {
+          "id": "dullness",
+          "text": {
+            "en": "Boost glow and fight dullness",
+            "ar": "زيادة الإشراق ومحاربة البهتان"
+          }
+        },
+        {
+          "id": "fine_lines",
+          "text": {
+            "en": "Soften fine lines and wrinkles",
+            "ar": "تخفيف الخطوط الدقيقة والتجاعيد"
+          }
+        },
+        {
+          "id": "dryness_barrier",
+          "text": {
+            "en": "Deep hydration and barrier repair",
+            "ar": "ترطيب عميق وإصلاح حاجز البشرة"
+          }
+        },
+        {
+          "id": "redness",
+          "text": {
+            "en": "Calm redness and irritation",
+            "ar": "تهدئة الاحمرار والتهيج"
+          }
+        },
+        {
+          "id": "pores_texture",
+          "text": {
+            "en": "Refine pores and rough texture",
+            "ar": "تصغير المسام وتنعيم الملمس"
+          }
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "text": {
+        "en": "Is there a second goal?",
+        "ar": "هل لديك هدف ثانٍ؟"
+      },
+      "options": [
+        {
+          "id": "breakouts",
+          "text": {
+            "en": "Clear up acne and blemishes",
+            "ar": "تصفية حب الشباب والشوائب"
+          }
+        },
+        {
+          "id": "dark_spots",
+          "text": {
+            "en": "Fade dark spots and uneven tone",
+            "ar": "تفتيح البقع الداكنة وتوحيد اللون"
+          }
+        },
+        {
+          "id": "dullness",
+          "text": {
+            "en": "Boost glow and fight dullness",
+            "ar": "زيادة الإشراق ومحاربة البهتان"
+          }
+        },
+        {
+          "id": "fine_lines",
+          "text": {
+            "en": "Soften fine lines and wrinkles",
+            "ar": "تخفيف الخطوط الدقيقة والتجاعيد"
+          }
+        },
+        {
+          "id": "dryness_barrier",
+          "text": {
+            "en": "Deep hydration and barrier repair",
+            "ar": "ترطيب عميق وإصلاح حاجز البشرة"
+          }
+        },
+        {
+          "id": "redness",
+          "text": {
+            "en": "Calm redness and irritation",
+            "ar": "تهدئة الاحمرار والتهيج"
+          }
+        },
+        {
+          "id": "pores_texture",
+          "text": {
+            "en": "Refine pores and rough texture",
+            "ar": "تصغير المسام وتنعيم الملمس"
+          }
+        },
+        {
+          "id": "none",
+          "text": {
+            "en": "Nothing else right now",
+            "ar": "لا شيء آخر حاليًا"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "text": {
+        "en": "How much sun exposure do you get daily?",
+        "ar": "ما مقدار التعرض للشمس الذي تحصل عليه يوميًا؟"
+      },
+      "options": [
+        {
+          "id": "high",
+          "text": {
+            "en": "High (outdoor activities)",
+            "ar": "عالي (أنشطة خارجية)"
+          }
+        },
+        {
+          "id": "moderate",
+          "text": {
+            "en": "Moderate (commuting)",
+            "ar": "متوسط (التنقل)"
+          }
+        },
+        {
+          "id": "low",
+          "text": {
+            "en": "Low (mostly indoors)",
+            "ar": "منخفض (معظم الوقت في الداخل)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "text": {
+        "en": "Have you used retinol or exfoliating acids (AHA/BHA) before?",
+        "ar": "هل استخدمت الريتينول أو أحماض التقشير (AHA/BHA) من قبل؟"
+      },
+      "options": [
+        {
+          "id": "never",
+          "text": {
+            "en": "Never",
+            "ar": "أبدًا"
+          }
+        },
+        {
+          "id": "occasionally",
+          "text": {
+            "en": "Occasionally",
+            "ar": "أحيانًا"
+          }
+        },
+        {
+          "id": "regularly",
+          "text": {
+            "en": "Regularly",
+            "ar": "بانتظام"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pregnancy",
+      "text": {
+        "en": "Are you pregnant, breastfeeding, or trying to conceive?",
+        "ar": "هل أنتِ حامل أو مرضعة أو تحاولين الحمل؟"
+      },
+      "options": [
+        {
+          "id": "yes",
+          "text": {
+            "en": "Yes",
+            "ar": "نعم"
+          }
+        },
+        {
+          "id": "no",
+          "text": {
+            "en": "No",
+            "ar": "لا"
+          }
+        },
+        {
+          "id": "prefer_not",
+          "text": {
+            "en": "Prefer not to say",
+            "ar": "أفضل عدم الإجابة"
+          }
+        }
+      ]
+    }
+  ],
+  "strings": {
+    "en": {
+      "quizTitle": "Skin Analysis",
+      "quizSubtitle": "Get your personalized K-Beauty routine in 2 minutes",
+      "startQuiz": "Start Analysis",
+      "next": "Next",
+      "back": "Back",
+      "calculating": "Analyzing your skin profile...",
+      "calculatingSub": "Matching your answers with safe, suitable products",
+      "analysisComplete": "Analysis Complete",
+      "yourCuratedRoutine": "Your Curated Routine",
+      "retakeQuiz": "Retake Quiz",
+      "shopAll": "Shop All Products",
+      "infoDisclaimer": "Note: This analysis is for educational purposes. Always consult a dermatologist for medical concerns.",
+      "consultDermatologist": "Consult a dermatologist for professional medical advice.",
+      "analysisConfidence": "Analysis Confidence",
+      "basedOnData": "Based on how consistent your answers are",
+      "confidenceHigh": "High confidence",
+      "confidenceMedium": "Medium confidence",
+      "confidenceLow": "Low confidence",
+      "yourPersona": "Your Skin Persona",
+      "recommendedStrategy": "Recommended Strategy",
+      "whyItWorksTitle": "Why this works for you",
+      "expectedForecast": "Expected Forecast",
+      "sensitivity": "Sensitivity",
+      "oilControl": "Oil Control",
+      "hydration": "Hydration",
+      "skinTypeRow": "Skin type",
+      "acneRow": "Breakouts",
+      "dehydratedYes": "Dehydrated",
+      "dehydratedNo": "Well hydrated",
+      "questionOf": "Question {current} of {total}",
+      "resultsTitle": "Your Skin Persona",
+      "confidence": "Analysis Confidence",
+      "routine": "Your Personalized Routine",
+      "am": "Morning",
+      "pm": "Evening",
+      "weeklyTitle": "Weekly treatment",
+      "weeklyFrequency": "1 to 2 times per week",
+      "notesTitle": "Good to know",
+      "noSafeMatch": "No safe match in our catalog for this step",
+      "errorTitle": "We couldn't complete your analysis.",
+      "errorBody": "Please retake the quiz.",
+      "retry": "Retake Quiz",
+      "safetyNote": "Safety Note",
+      "addToCart": "Add Routine to Cart",
+      "resetQuiz": "Retake Quiz",
+      "viewPrevious": "View Previous Results",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "dry": "Dry",
+      "oily": "Oily",
+      "sensitive": "Sensitive",
+      "combination": "Combination",
+      "normal": "Normal",
+      "step": "Step",
+      "heroPick": "Hero Pick",
+      "match": "Match",
+      "close": "Close",
+      "switchLanguage": "Switch language",
+      "questionProgress": "Quiz progress",
+      "yourSkinProfile": "Your skin profile",
+      "oiliness": "Oiliness",
+      "mainFocus": "Main focus",
+      "yourStrategy": "Your strategy",
+      "keyActives": "Key actives",
+      "routineIntro": "Follow the steps in order. Wait about a minute between layers.",
+      "routineSwitchLabel": "Routine time of day",
+      "stepNumber": "Step {n}",
+      "whatToExpect": "What to expect",
+      "viewProduct": "View {name}",
+      "addProductToCart": "Add {name} to cart",
+      "addToWishlist": "Save {name} to wishlist",
+      "removeFromWishlist": "Remove {name} from wishlist",
+      "addFullRoutine": "Add full routine to cart",
+      "routineTotal": "Routine total",
+      "productCount": "{count} products",
+      "productCountOne": "1 product",
+      "shopForStep": "Browse the shop",
+      "safetyCallout": "Safety first",
+      "perWeek": "per week"
+    },
+    "ar": {
+      "quizTitle": "تحليل البشرة",
+      "quizSubtitle": "احصل على روتين K-Beauty المخصص لك في دقيقتين",
+      "startQuiz": "ابدأ التحليل",
+      "next": "التالي",
+      "back": "السابق",
+      "calculating": "جاري تحليل ملف بشرتك...",
+      "calculatingSub": "نطابق إجاباتك مع منتجات آمنة ومناسبة",
+      "analysisComplete": "اكتمل التحليل",
+      "yourCuratedRoutine": "روتينك المنسق",
+      "retakeQuiz": "إعادة الاختبار",
+      "shopAll": "تسوق جميع المنتجات",
+      "infoDisclaimer": "ملاحظة: هذا التحليل لأغراض تعليمية فقط. استشر دائمًا طبيب الأمراض الجلدية للمخاوف الطبية.",
+      "consultDermatologist": "استشر طبيب جلدية للحصول على نصيحة طبية متخصصة.",
+      "analysisConfidence": "ثقة التحليل",
+      "basedOnData": "بناءً على مدى اتساق إجاباتك",
+      "confidenceHigh": "ثقة عالية",
+      "confidenceMedium": "ثقة متوسطة",
+      "confidenceLow": "ثقة منخفضة",
+      "yourPersona": "شخصية بشرتك",
+      "recommendedStrategy": "الاستراتيجية الموصى بها",
+      "whyItWorksTitle": "لماذا يناسبك هذا الروتين",
+      "expectedForecast": "التوقعات المتوقعة",
+      "sensitivity": "الحساسية",
+      "oilControl": "التحكم بالزيوت",
+      "hydration": "الترطيب",
+      "skinTypeRow": "نوع البشرة",
+      "acneRow": "البثور",
+      "dehydratedYes": "تعاني من نقص الترطيب",
+      "dehydratedNo": "رطبة بشكل جيد",
+      "questionOf": "السؤال {current} من {total}",
+      "resultsTitle": "شخصية بشرتك",
+      "confidence": "دقة التحليل",
+      "routine": "روتينك المخصص",
+      "am": "الصباح",
+      "pm": "المساء",
+      "weeklyTitle": "علاج أسبوعي",
+      "weeklyFrequency": "مرة إلى مرتين في الأسبوع",
+      "notesTitle": "معلومات مفيدة",
+      "noSafeMatch": "لا يوجد منتج آمن مناسب في كتالوجنا لهذه الخطوة",
+      "errorTitle": "تعذر إكمال تحليلك.",
+      "errorBody": "يرجى إعادة الاختبار.",
+      "retry": "إعادة الاختبار",
+      "safetyNote": "ملاحظة السلامة",
+      "addToCart": "إضافة الروتين للسلة",
+      "resetQuiz": "إعادة الاختبار",
+      "viewPrevious": "عرض النتائج السابقة",
+      "high": "عالي",
+      "medium": "متوسط",
+      "low": "منخفض",
+      "dry": "جافة",
+      "oily": "دهنية",
+      "sensitive": "حساسة",
+      "combination": "مختلطة",
+      "normal": "عادية",
+      "step": "خطوة",
+      "heroPick": "اختيارنا الأفضل",
+      "match": "تطابق",
+      "close": "إغلاق",
+      "switchLanguage": "تغيير اللغة",
+      "questionProgress": "تقدم الاختبار",
+      "yourSkinProfile": "ملف بشرتك",
+      "oiliness": "الدهون",
+      "mainFocus": "أولويتك",
+      "yourStrategy": "استراتيجيتك",
+      "keyActives": "أهم المكونات الفعالة",
+      "routineIntro": "اتبع الخطوات بالترتيب، وانتظر دقيقة تقريبًا بين الطبقات.",
+      "routineSwitchLabel": "وقت الروتين",
+      "stepNumber": "الخطوة {n}",
+      "whatToExpect": "ماذا تتوقع",
+      "viewProduct": "عرض {name}",
+      "addProductToCart": "أضف {name} إلى السلة",
+      "addToWishlist": "احفظ {name} في المفضلة",
+      "removeFromWishlist": "أزل {name} من المفضلة",
+      "addFullRoutine": "أضف الروتين كاملًا إلى السلة",
+      "routineTotal": "إجمالي الروتين",
+      "productCount": "{count} منتجات",
+      "productCountOne": "منتج واحد",
+      "shopForStep": "تصفح المتجر",
+      "safetyCallout": "السلامة أولًا",
+      "perWeek": "في الأسبوع"
+    }
+  }
+}
